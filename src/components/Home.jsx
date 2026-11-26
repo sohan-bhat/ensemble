@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import TitlePin from '../components/TitlePin.jsx';
+import TitlePin from './TitlePin.jsx';
 
 const REDUCED_MOTION = typeof window !== 'undefined' &&
   window.matchMedia('(prefers-reduced-motion: reduce)').matches;

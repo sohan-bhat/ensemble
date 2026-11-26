@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Home from './pages/Home.jsx';
-import Score from './pages/Score.jsx';
+import Home from './components/Home.jsx';
+import Score from './components/Score.jsx';
 
 export default function App() {
   return (

@@ -5,9 +5,9 @@ import useGeolocation from '../hooks/useGeolocation.js';
 import { ScoreRenderer, getEffectiveSignature } from '../lib/vexflow-helpers.js';
 import { PlaybackEngine } from '../lib/playback.js';
 import { API } from '../api.js';
-import Editor from '../components/Editor.jsx';
-import HistoryPopup from '../components/HistoryPopup.jsx';
-import TitlePin from '../components/TitlePin.jsx';
+import Editor from './Editor.jsx';
+import HistoryPopup from './HistoryPopup.jsx';
+import TitlePin from './TitlePin.jsx';
 
 const KEY_NAMES = {
   C: 'C Major', G: 'G Major', D: 'D Major', A: 'A Major',
