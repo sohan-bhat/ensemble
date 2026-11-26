@@ -4,7 +4,7 @@ import {
 } from 'vexflow';
 import {
   DUR_TO_BEATS, getKeyAccidentals, buildMeasureNotes, getEffectiveSignature,
-} from '../lib/vexflow-helpers.js';
+} from '../vexflow-helpers.js';
 import { API } from '../api.js';
 
 const DIATONIC = ['C', 'D', 'E', 'F', 'G', 'A', 'B'];
