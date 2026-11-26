@@ -56,26 +56,23 @@ src/
   main.jsx                        React root + global CSS imports
   App.jsx                         react-router-dom <Routes>
   api.js                          fetch wrappers around the REST endpoints
-  styles/
-    style.css                     Shared design tokens + Score-page styles
-    welcome.css                   Home-page styles (scroll runway + scenes)
-  lib/
-    vexflow-helpers.js            Pure helpers + `ScoreRenderer` class (takes DOM
+  style.css                       Shared design tokens + Score-page styles
+  welcome.css                     Home-page styles (scroll runway + scenes)
+  vexflow-helpers.js              Pure helpers + `ScoreRenderer` class (takes DOM
                                   refs, not IDs — composes cleanly with React)
-    playback.js                   `PlaybackEngine` class — Web Audio sample
+  playback.js                     `PlaybackEngine` class — Web Audio sample
                                   player with MusyngKite mp3s + sine fallback
   hooks/
     useScore.js                   Fetch + EventSource subscription; exposes
                                   `scoreData`, functional setter, `noteCount`
     useSession.js                 Stable session UUID (useRef)
     useGeolocation.js             Cached ipapi.co lookup
-  pages/
+  components/
     Home.jsx                      Hero (dot constellation + cursor-reactive
                                   waves canvas) + sticky-stage scroll runway
                                   with 5 scenes driven by scroll progress
     Score.jsx                     Orchestrator: header + transport +
                                   ScoreRenderer + Editor + HistoryPopup
-  components/
     Editor.jsx                    Floating overlay; VexFlow editor stave + beat
                                   grid + ghost canvas (mouse + touch handlers)
     HistoryPopup.jsx              Recent contributions modal
